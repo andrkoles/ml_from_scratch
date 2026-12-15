@@ -32,5 +32,5 @@ model.fit(X, y)
 Here is the logo of the library:
 
 <p align="center">
-    <img src="logo/logo.png" width="300" alt="Logo">
+    <img src="logo/logo.svg" width="300" alt="Logo">
 </p>
